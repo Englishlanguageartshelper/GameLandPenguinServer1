@@ -1,5 +1,25 @@
 [
   {
+    "id": "paper-io-2",
+    "title": "Paper Io 2",
+    "slug": "paper-io-2",
+    "category": "Arcade",
+    "description": "Paper.io 2 is a territory-capturing arcade game where you guide a moving block in any direction to loop trails back into your claimed area and conquer the map while avoiding rivals who can eliminate you by crossing your exposed trail.",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=600",
+    "embedUrl": "https://penguincodingforeducationallearning.github.io/PaperIO2/",
+    "embedType": "iframe",
+    "tags": ["popular"],
+    "rating": 5.0,
+    "playCount": 14200,
+    "controls": [
+      { "key": "Arrow Keys", "action": "Steer your block or character up, down, left, and right." },
+    ],
+    "author": "Voodoo",
+    "isFeatured": true,
+    "isPopular": true,
+    "isNew": true
+  },
+  {
     "id": "penguin-music-lounge",
     "title": "Penguin Beats: Music Lounge",
     "slug": "penguin-music-lounge",
