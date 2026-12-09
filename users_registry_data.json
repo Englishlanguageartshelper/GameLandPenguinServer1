@@ -16,7 +16,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "999": {
     "points": 12,
@@ -35,7 +41,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "1234": {
     "points": 11,
@@ -54,7 +63,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "2026": {
     "points": 11,
@@ -72,7 +85,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "8945": {
     "points": 11,
@@ -91,6 +107,25 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
+  },
+  "9497": {
+    "points": 37,
+    "username": "9497",
+    "name": "I am pibble",
+    "email": "oliver.rathmann@franklinsabers.org",
+    "passwordHash": "enc_sha256:45483bd3a74d700c88b370adf4ed03aa947dd25d80f260bb1b0d424f9b42b725",
+    "createdAt": "2026-11-11T18:02:50.089Z",
+    "lastLogin": "2026-11-11T18:02:50.089Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
     "isBanned": false
   },
   "12345": {
@@ -110,7 +145,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "674167": {
     "points": 16,
@@ -129,7 +169,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "play_5_games",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "123456789": {
     "points": 12,
@@ -148,18 +194,23 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "pebblesthepenguinishaany83": {
+    "points": 80,
     "username": "Pebblesthepenguinishaany83",
     "name": "Pebbles (Ishaan)",
     "email": "ishaany83@gmail.com",
     "createdAt": "2026-11-14T00:51:44.613Z",
-    "lastLogin": "2026-11-28T20:59:54.676Z",
+    "lastLogin": "2026-12-01T21:53:16.422Z",
     "isAdmin": true,
     "isVip": true,
     "vipLevel": "Diamond",
-    "points": 80,
     "adminClaimed": true,
     "passwordHash": "scrypt:61881ff202c697bb3e4fb6d869023e4c:b938ec8910ad5a60060ba106a21c13ce1fe51a60a080895164766ce8f77929f41343af34ac408c440ffa9c17f5f9ea6f636556e3adaf5416d4859aeaffd1721e",
     "loginStreak": 1,
@@ -174,7 +225,13 @@
     "snacksInventory": {},
     "penguinHappiness": 100,
     "penguinFeedCount": 2,
-    "isBanned": false
+    "isBanned": false,
+    "purchasedItemIds": [
+      "store-snack-crab"
+    ],
+    "unlockedTitles": [
+      "Penguin Overlord Title"
+    ]
   },
   "test_pass_alpha": {
     "points": 21,
@@ -197,21 +254,28 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "purchasedItemIds": [
+      "store-mystery-box"
+    ],
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "test_pass_beta": {
-    "points": 14,
+    "points": 15,
     "username": "test_pass_beta",
     "passwordHash": "enc_sha256:12c129a362326b653597dc9c12ce328849a1cb6227a3215d66a6e92b29272d61",
     "name": "Beta Tester Pass #2",
     "email": "beta@gameland.test",
     "createdAt": "2026-09-21T18:00:59.503Z",
-    "lastLogin": "2026-09-21T18:00:59.503Z",
+    "lastLogin": "2026-12-01T19:31:29.865Z",
     "isAdmin": false,
     "isTestAccount": true,
-    "testAccountUsed": false,
+    "testAccountUsed": true,
     "isVip": false,
-    "testAccountUsedAt": "2026-10-19T20:21:11.984Z",
+    "testAccountUsedAt": "2026-12-01T19:31:29.865Z",
     "loginStreak": 1,
     "lastStreakDate": "2026-11-05",
     "hasPenguinBadge": false,
@@ -219,7 +283,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "test_pass_vip": {
     "points": 32,
@@ -243,7 +310,19 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": true,
+    "unlockedTrophyIds": [
+      "first_game",
+      "vip_unlocked",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m",
+      "play_5_games"
+    ],
+    "banReason": "Temporary suspension for violating GameLand rules.",
+    "bannedAt": "2026-12-01T18:03:47.802Z",
+    "bannedUntil": "2026-12-02T18:03:47.799Z",
+    "bannedBy": "pebblesthepenguinishaany83"
   },
   "gamer": {
     "points": 260,
@@ -304,7 +383,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "purchasedItemIds": [
+      "store-mystery-legend"
+    ]
   },
   "helloooooooo": {
     "points": 15,
@@ -380,13 +462,13 @@
     "hasPenguinBadge": false,
     "mysteryGifts": [],
     "isAdmin": false,
-    "isVip": true,
-    "vipLevel": "Gold",
-    "vipGrantedAt": "2026-08-25T16:51:23.073Z",
+    "isVip": false,
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "vipLevel": "Gold",
+    "vipGrantedAt": "2026-08-25T16:51:23.073Z"
   },
   "vip_member_3339": {
     "points": 10,
@@ -481,13 +563,13 @@
     "isBanned": false
   },
   "everett": {
-    "points": 12,
+    "points": 16,
     "username": "everett",
-    "passwordHash": "enc_sha256:34fefd16dd87315a9373578126c511f7d6fe34530a75f5f3d21e859c1914e727",
+    "passwordHash": "scrypt:99906fd9a5637b1528d0960f46e650aa:dae32725bd16097e506ccea05067268c06f53c1fba4fd76e4a862e3403d9a00f5905b9147b9bb9b40d83997be28d4a133ce3ac4bcdad8a8113af184c6a035e3c",
     "name": "everett",
     "email": "everett.zielinski@franklinsabers.org",
     "createdAt": "2026-09-09T19:42:25.057Z",
-    "lastLogin": "2026-09-09T19:42:25.057Z",
+    "lastLogin": "2026-12-01T17:52:53.209Z",
     "unlockedTrophyIds": [
       "first_game",
       "playtime_1m"
@@ -497,14 +579,21 @@
     "hasPenguinBadge": false,
     "mysteryGifts": [],
     "isVip": true,
-    "vipLevel": "Gold",
-    "vipGrantedAt": "2026-09-09T19:51:15.372Z",
+    "vipLevel": "Diamond",
+    "vipGrantedAt": "2026-12-01T15:23:50.069Z",
     "avatar": "classic",
     "isAdmin": false,
     "snacksInventory": {},
     "penguinHappiness": 100,
     "penguinFeedCount": 1,
-    "isBanned": false
+    "isBanned": false,
+    "purchasedItemIds": [
+      "store-snack-crab",
+      "store-mystery-mega"
+    ],
+    "unlockedTitles": [
+      "Arctic Champion Title"
+    ]
   },
   "esmr": {
     "points": 11,
@@ -840,11 +929,11 @@
   "notwesley": {
     "points": 12,
     "username": "notwesley",
-    "passwordHash": "enc_sha256:355a5d6f0996018e1736a1a3f09b1f00298c5c374ac823de06ca73f1b4ed3338",
+    "passwordHash": "scrypt:3577e58a9f0c6e829ca6c9a98d21d240:ab033bd98da579043a1f88c0d32d32629466594107f906a83131b5986b4a57d9a7fdf8e6092441809e5be6ac0580ce6724b980262be78a976ece36937228fbf2",
     "name": "NotWesley",
     "email": "wesley.eifler@franklinsabers.org",
     "createdAt": "2026-09-22T00:23:00.044Z",
-    "lastLogin": "2026-09-22T00:23:00.044Z",
+    "lastLogin": "2026-12-01T15:16:24.188Z",
     "isAdmin": false,
     "isVip": false,
     "vipLevel": "Diamond",
@@ -858,7 +947,14 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "purchasedItemIds": [
+      "store-frame-cyan"
+    ],
+    "unlockedTrophyIds": [
+      "first_game",
+      "vip_unlocked"
+    ]
   },
   "health_check_user": {
     "points": 10,
@@ -899,7 +995,14 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m",
+      "play_5_games"
+    ]
   },
   "hhiiii": {
     "points": 12,
@@ -918,7 +1021,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "thyghuyew": {
     "points": 12,
@@ -936,7 +1043,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "gdkid67": {
     "points": 12,
@@ -955,7 +1066,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "romanrizz": {
     "points": 17,
@@ -986,7 +1102,19 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "purchasedItemIds": [
+      "store-mystery-mega"
+    ],
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m",
+      "play_5_games",
+      "play_15_games",
+      "streak_3d"
+    ]
   },
   "haha": {
     "points": 14,
@@ -1005,7 +1133,15 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m",
+      "play_5_games",
+      "streak_3d"
+    ]
   },
   "maxlevl": {
     "points": 13,
@@ -1026,7 +1162,13 @@
     },
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "purchasedItemIds": [
+      "store-snack-krill"
+    ],
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "bestpilot2000": {
     "points": 13,
@@ -1050,7 +1192,14 @@
     },
     "penguinHappiness": 100,
     "penguinFeedCount": 3,
-    "isBanned": false
+    "isBanned": false,
+    "purchasedItemIds": [
+      "store-snack-shrimp",
+      "store-snack-krill"
+    ],
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "riyanking4": {
     "points": 13,
@@ -1069,7 +1218,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "artur5389": {
     "points": 11,
@@ -1088,18 +1242,22 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "nasadude": {
-    "points": 27,
+    "points": 28,
     "username": "nasadude",
     "name": "NASADude",
     "email": "Benjamin.braun@gmail.com",
     "createdAt": "2026-10-06T21:59:24.158Z",
-    "lastLogin": "2026-10-06T21:59:24.158Z",
+    "lastLogin": "2026-11-29T22:58:57.904Z",
     "isAdmin": false,
     "isVip": false,
-    "passwordHash": "enc_sha256:7e92d13b3e5317f11cd574c07371127e0bfee8f6083aa4cfd7d1804e0917d459",
+    "passwordHash": "scrypt:9f37e360a0a7c0d8e8d44b1cd1580b0a:3a3876eac1de5d1a6f81955617b8bd3836cab30231f81ae1d133cd2166bf8183a5798a54229fd3662db3cc9f9d6c0ec6c5391d4ed3e481de331c501cd05eb0a4",
     "loginStreak": 1,
     "lastStreakDate": "2026-10-14",
     "hasPenguinBadge": true,
@@ -1107,7 +1265,18 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "purchasedItemIds": [
+      "store-snack-krill"
+    ],
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "play_5_games",
+      "playtime_30m",
+      "play_15_games"
+    ]
   },
   "julfab": {
     "points": 14,
@@ -1126,7 +1295,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "h9knight": {
     "points": 11,
@@ -1145,7 +1320,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "solo": {
     "points": 18,
@@ -1155,7 +1334,7 @@
     "createdAt": "2026-10-09T20:21:05.338Z",
     "lastLogin": "2026-10-09T20:21:05.338Z",
     "isAdmin": false,
-    "isVip": false,
+    "isVip": true,
     "passwordHash": "enc_sha256:3c0dd7e7a5e3edd9f195473e56602fd8bb9c2884bedfe1690126ac7533fc31dc",
     "loginStreak": 6,
     "lastStreakDate": "2026-11-13",
@@ -1164,7 +1343,18 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "purchasedItemIds": [
+      "store-snack-shrimp",
+      "store-vip-gold"
+    ],
+    "vipLevel": "Gold",
+    "vipGrantedAt": "2026-11-30T13:02:00.949Z",
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "butterchickenman": {
     "points": 0,
@@ -1202,7 +1392,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "hihi": {
     "points": 12,
@@ -1221,7 +1416,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "eastons": {
     "points": 15,
@@ -1240,7 +1439,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "luka": {
     "points": 12,
@@ -1259,7 +1462,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "sabers6413": {
     "points": 11,
@@ -1277,7 +1485,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "mrmonkey2222": {
     "points": 11,
@@ -1296,7 +1507,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "fateh": {
     "points": 12,
@@ -1315,7 +1531,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "mason": {
     "points": 11,
@@ -1334,7 +1553,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "panda_man0009": {
     "points": 11,
@@ -1353,7 +1575,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "thegoat2026": {
     "points": 11,
@@ -1372,7 +1600,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "pickle": {
     "points": 11,
@@ -1391,7 +1623,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "hiiii": {
     "points": 12,
@@ -1409,7 +1645,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "fateh_d": {
     "points": 11,
@@ -1428,7 +1668,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "robertzimmanck": {
     "points": 15,
@@ -1447,7 +1691,14 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m",
+      "play_5_games"
+    ]
   },
   "roman2468": {
     "points": 19,
@@ -1466,7 +1717,14 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "play_5_games",
+      "playtime_1m",
+      "play_15_games",
+      "playtime_10m"
+    ]
   },
   "max1234": {
     "points": 15,
@@ -1486,7 +1744,16 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "play_5_games"
+    ],
+    "purchasedItemIds": [
+      "store-mystery-mega"
+    ]
   },
   "kingboy1": {
     "points": 12,
@@ -1505,7 +1772,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "solosolo": {
     "points": 13,
@@ -1524,7 +1795,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "bbplays27": {
     "points": 11,
@@ -1543,7 +1820,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "gdkid6767": {
     "points": 11,
@@ -1562,7 +1844,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "sealo1242": {
     "points": 12,
@@ -1581,7 +1867,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "singh": {
     "points": 14,
@@ -1599,7 +1891,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "cotten": {
     "points": 16,
@@ -1618,7 +1915,14 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "play_5_games",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "gabriel_zielinsi": {
     "points": 0,
@@ -1655,7 +1959,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "misterism92": {
     "points": 21,
@@ -1674,7 +1983,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "play_5_games"
+    ]
   },
   "jacktheman": {
     "points": 12,
@@ -1693,7 +2006,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "hihihihi": {
     "points": 19,
@@ -1712,7 +2029,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "play_5_games",
+      "playtime_10m"
+    ]
   },
   "the_goat_2026": {
     "points": 0,
@@ -1732,7 +2055,19 @@
     "snacksInventory": {},
     "penguinHappiness": 100,
     "penguinFeedCount": 1,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "play_5_games",
+      "vip_unlocked",
+      "play_15_games",
+      "playtime_1m",
+      "playtime_10m"
+    ],
+    "purchasedItemIds": [
+      "store-mystery-mega",
+      "store-mystery-box"
+    ]
   },
   "panda": {
     "points": 11,
@@ -1750,7 +2085,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "jesusiskng": {
     "points": 11,
@@ -1769,7 +2110,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "gamer213": {
     "points": 11,
@@ -1787,7 +2131,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "gamer21242323": {
     "points": 11,
@@ -1806,7 +2154,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "iliketrees": {
     "points": 13,
@@ -1825,7 +2176,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "rizzler": {
     "points": 12,
@@ -1847,7 +2201,20 @@
     },
     "penguinHappiness": 100,
     "penguinFeedCount": 2,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m",
+      "play_5_games",
+      "play_15_games"
+    ],
+    "purchasedItemIds": [
+      "store-snack-krill",
+      "store-snack-shrimp",
+      "store-snack-icecream"
+    ]
   },
   "dr4g0nsw0rd": {
     "points": 13,
@@ -1865,7 +2232,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "kettledagaot": {
     "points": 11,
@@ -1883,7 +2255,15 @@
     "snacksInventory": {},
     "penguinHappiness": 100,
     "penguinFeedCount": 3,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ],
+    "purchasedItemIds": [
+      "store-snack-krill",
+      "store-snack-shrimp"
+    ]
   },
   "katherine": {
     "points": 13,
@@ -1902,7 +2282,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "e_g_gamer123": {
     "points": 11,
@@ -1920,7 +2304,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "matthewist": {
     "points": 11,
@@ -1939,7 +2326,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "luckyb_147": {
     "points": 19,
@@ -1960,7 +2351,17 @@
     },
     "penguinHappiness": 93,
     "penguinFeedCount": 1,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "play_5_games",
+      "playtime_30m"
+    ],
+    "purchasedItemIds": [
+      "store-snack-krill"
+    ]
   },
   "fateh_dhillon": {
     "points": 12,
@@ -1979,7 +2380,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "6767641hash": {
     "points": 12,
@@ -1998,7 +2404,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "backupmaxlevel": {
     "points": 11,
@@ -2017,7 +2426,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "thegingerbreadnoob": {
     "points": 30,
@@ -2038,7 +2451,19 @@
     },
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "play_5_games",
+      "playtime_10m",
+      "playtime_30m",
+      "play_15_games",
+      "streak_3d"
+    ],
+    "purchasedItemIds": [
+      "store-snack-krill"
+    ]
   },
   "gamer_123": {
     "points": 9,
@@ -2057,7 +2482,17 @@
     "snacksInventory": {},
     "penguinHappiness": 97,
     "penguinFeedCount": 1,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ],
+    "purchasedItemIds": [
+      "store-snack-sardine"
+    ],
+    "unlockedTitles": [
+      "Ice Explorer Title"
+    ]
   },
   "gamer232": {
     "points": 12,
@@ -2076,7 +2511,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "4rrrrrr": {
     "points": 11,
@@ -2095,21 +2534,25 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "diddle_monger": {
-    "points": 503,
+    "points": 1006,
     "username": "diddle_monger",
     "name": "Diddle_monger",
     "email": "theo.robinson@Franklinsabers.com",
     "createdAt": "2026-10-27T12:36:41.492Z",
-    "lastLogin": "2026-10-27T12:36:41.492Z",
+    "lastLogin": "2026-12-01T13:36:10.347Z",
     "isAdmin": false,
     "isVip": false,
     "vipLevel": "Diamond",
     "vipGrantedAt": "2026-11-13T16:50:02.029Z",
     "avatar": "classic",
-    "passwordHash": "enc_sha256:d8b8b37f5d87cfb70503956ad3b324142e760b9d9a08f75c965bdee6c31e3a84",
+    "passwordHash": "scrypt:819f4992dd9e8e83a36fb05e093eeec5:d24e3e90a2d036a7cef152a11ec1f4e86534f665a09a12b913c29514d28acd6ec4eb6703a338bbabea71247fdbd986142e936fa241941c85df9f07ae6ce0dccc",
     "loginStreak": 1,
     "lastStreakDate": "2026-10-28",
     "hasPenguinBadge": false,
@@ -2138,7 +2581,19 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m",
+      "play_5_games",
+      "vip_unlocked"
+    ],
+    "purchasedItemIds": [
+      "store-mystery-box",
+      "store-mystery-mega"
+    ]
   },
   "alextheking": {
     "points": 17,
@@ -2158,18 +2613,22 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "abdallah": {
-    "points": 13,
+    "points": 14,
     "username": "abdallah",
     "name": "Abdallah",
     "email": "Abdallah.elimam@gmail.com",
     "createdAt": "2026-10-27T14:27:26.792Z",
-    "lastLogin": "2026-10-27T14:27:26.792Z",
+    "lastLogin": "2026-11-29T22:03:32.643Z",
     "isAdmin": false,
     "isVip": false,
-    "passwordHash": "enc_sha256:d9b5a6e7352c1d5fbdfb84a36db6cd5cea54179316278d12752eff8a3c8c04d4",
+    "passwordHash": "scrypt:1668ae9422a075a87455fd8337d821ed:7dceabff10bf255be16367f014422006db78da10fbdab70a248b8016ce7404e5d7485a33add3c96feade7f722c6bbd520ff23e391abab4d9aac8e159f79e7ecd",
     "loginStreak": 1,
     "lastStreakDate": "2026-10-27",
     "hasPenguinBadge": false,
@@ -2177,7 +2636,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "jamo": {
     "points": 12,
@@ -2196,7 +2659,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "ronaldinho": {
     "points": 11,
@@ -2215,7 +2682,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "xander": {
     "points": 15,
@@ -2234,7 +2705,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "yoshijunior": {
     "points": 11,
@@ -2252,7 +2726,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "tatumisgoat0": {
     "points": 13,
@@ -2271,7 +2748,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "ebikekid": {
     "points": 17,
@@ -2291,7 +2772,17 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "play_5_games"
+    ],
+    "purchasedItemIds": [
+      "store-booster-pts-2x",
+      "store-booster-lucky"
+    ]
   },
   "owenthegoat_04": {
     "points": 11,
@@ -2310,7 +2801,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "cotten1": {
     "points": 12,
@@ -2331,7 +2826,21 @@
     },
     "penguinHappiness": 100,
     "penguinFeedCount": 1,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "play_5_games",
+      "playtime_30m"
+    ],
+    "purchasedItemIds": [
+      "store-mystery-box",
+      "store-snack-shrimp"
+    ],
+    "unlockedTitles": [
+      "Ice Explorer Title"
+    ]
   },
   "stuebs615": {
     "points": 13,
@@ -2350,7 +2859,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "razvan": {
     "points": 11,
@@ -2372,7 +2886,14 @@
     },
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ],
+    "purchasedItemIds": [
+      "store-snack-krill",
+      "store-snack-snowcone"
+    ]
   },
   "676767676767676767": {
     "points": 11,
@@ -2391,7 +2912,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "bob": {
     "points": 11,
@@ -2410,7 +2934,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "test_pass_9931": {
     "points": 11,
@@ -2432,7 +2961,15 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m",
+      "play_5_games",
+      "play_15_games"
+    ]
   },
   "hfuoahemsjicfohwersiuhjgximow": {
     "points": 11,
@@ -2450,7 +2987,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "inaaya": {
     "points": 11,
@@ -2469,7 +3010,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "tuffboi": {
     "points": 11,
@@ -2488,7 +3033,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "ayushikushi": {
     "points": 11,
@@ -2507,7 +3057,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "sho300": {
     "points": 14,
@@ -2526,7 +3081,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "1mcshwrvr": {
     "points": 11,
@@ -2545,7 +3105,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "huzzmaster69": {
     "points": 11,
@@ -2564,7 +3127,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "tytytyytytyt": {
     "points": 12,
@@ -2583,7 +3150,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "johnnhoji": {
     "points": 13,
@@ -2602,7 +3174,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "noah": {
     "points": 11,
@@ -2621,7 +3197,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "cwellid": {
     "points": 11,
@@ -2640,7 +3219,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "rbro727": {
     "points": 13,
@@ -2658,7 +3241,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "test_pass_6526": {
     "points": 11,
@@ -2680,7 +3267,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "test_pass_7190": {
     "points": 11,
@@ -2702,7 +3293,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "test_pass_5051": {
     "points": 11,
@@ -2724,7 +3318,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "test_pass_6369": {
     "points": 16,
@@ -2747,7 +3344,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "eastontootuff": {
     "points": 15,
@@ -2766,7 +3367,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "play_5_games",
+      "playtime_10m"
+    ]
   },
   "chouriogoat11": {
     "points": 14,
@@ -2785,7 +3392,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "manwithaplan": {
     "points": 12,
@@ -2804,7 +3417,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "xau": {
     "points": 13,
@@ -2823,7 +3440,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "gooner": {
     "points": 14,
@@ -2842,7 +3463,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "ewha": {
     "points": 11,
@@ -2861,7 +3486,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "hie": {
     "points": 13,
@@ -2880,7 +3509,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "futbolbwai": {
     "points": 16,
@@ -2899,7 +3531,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "sadassfsasc": {
     "points": 14,
@@ -2918,7 +3555,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "face_67zyx": {
     "points": 11,
@@ -2937,7 +3578,20 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "play_5_games",
+      "playtime_30m",
+      "play_15_games"
+    ],
+    "purchasedItemIds": [
+      "store-booster-pts-2x",
+      "store-booster-lucky",
+      "store-booster-panic"
+    ]
   },
   "koper_magic": {
     "points": 20,
@@ -2956,7 +3610,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "play_5_games",
+      "playtime_10m"
+    ]
   },
   "bennerrisgoted": {
     "points": 11,
@@ -2975,7 +3635,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "sebistuff": {
     "points": 15,
@@ -2994,7 +3660,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "play_5_games",
+      "playtime_10m"
+    ]
   },
   "bootymeatgamer": {
     "points": 5,
@@ -3024,7 +3696,17 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "purchasedItemIds": [
+      "store-mystery-mega"
+    ],
+    "unlockedTitles": [
+      "Arctic Champion Title"
+    ],
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "noo": {
     "points": 11,
@@ -3043,7 +3725,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "logas201400": {
     "points": 12,
@@ -3062,7 +3749,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "pooker": {
     "points": 11,
@@ -3081,7 +3772,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "ph4nt0m": {
     "points": 13,
@@ -3089,10 +3784,10 @@
     "name": "PH4NT0M",
     "email": "Rithvik.hemprabhu@franklinsabers.org",
     "createdAt": "2026-10-30T20:10:18.394Z",
-    "lastLogin": "2026-10-30T20:10:18.394Z",
+    "lastLogin": "2026-12-01T00:20:07.573Z",
     "isAdmin": false,
     "isVip": false,
-    "passwordHash": "enc_sha256:9f04827e3e1a7e432651cce49529fe6a088e7ec614c97de707dbd18a2ae8702e",
+    "passwordHash": "scrypt:ed20ef7519b686eef02ef23af40ea7fd:0eb72c0c12a4ff43d782fcf2dd3907e72e8205347c85274e4043bad1154eaab11779745bc547cb6449d76cd9192d4fa057b99335b0c041a4475626755cb07f0a",
     "loginStreak": 1,
     "lastStreakDate": "2026-11-02",
     "hasPenguinBadge": false,
@@ -3100,7 +3795,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "martin": {
     "points": 21,
@@ -3120,7 +3819,16 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "play_5_games",
+      "playtime_10m"
+    ],
+    "purchasedItemIds": [
+      "store-mystery-mega"
+    ]
   },
   "harryberry1234": {
     "points": 12,
@@ -3139,7 +3847,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "willyboy": {
     "points": 11,
@@ -3158,7 +3871,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "pinkdude": {
     "points": 11,
@@ -3177,7 +3894,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "coolboy": {
     "points": 12,
@@ -3196,7 +3916,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "v201_mapalo": {
     "points": 14,
@@ -3215,7 +3939,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "21351461364": {
     "points": 15,
@@ -3234,7 +3962,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "thegoatforever": {
     "points": 13,
@@ -3253,7 +3986,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "destroyerdeclan": {
     "points": 12,
@@ -3272,7 +4009,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "eggame": {
     "points": 11,
@@ -3291,7 +4032,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "dawsonnn": {
     "points": 14,
@@ -3310,7 +4054,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "jaydog": {
     "points": 12,
@@ -3329,7 +4077,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "owenvargas": {
     "points": 13,
@@ -3337,10 +4090,10 @@
     "name": "owen vargas",
     "email": "owen.vargas@franklinsabers.org",
     "createdAt": "2026-11-03T03:13:56.761Z",
-    "lastLogin": "2026-11-03T03:13:56.761Z",
+    "lastLogin": "2026-12-01T15:34:53.861Z",
     "isAdmin": false,
     "isVip": false,
-    "passwordHash": "enc_sha256:816ca08bcfbc69d4b586b36ee760fcba1eab956bb880641d3e342df4a9e3d401",
+    "passwordHash": "scrypt:dd14c8ddaac4df7052ff456a642d9f11:cb3a13ba6ea99b5f94d3eb84873bc5f8a8e57a68166aa611a1d714a4c50625d84b7b0d2bab8eff2c46ce359f2dee354c4b4f831937408df474b1857b7f449708",
     "loginStreak": 1,
     "lastStreakDate": "2026-11-03",
     "hasPenguinBadge": false,
@@ -3348,7 +4101,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "gamer12321": {
     "points": 13,
@@ -3369,18 +4126,34 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ],
+    "purchasedItemIds": [
+      "store-booster-lucky",
+      "store-booster-panic",
+      "store-booster-music",
+      "store-mystery-mega",
+      "store-mystery-box"
+    ],
+    "unlockedTitles": [
+      "Arctic Champion Title"
+    ]
   },
   "jajaja": {
-    "points": 11,
+    "points": 15,
     "username": "jajaja",
     "name": "jajaja",
     "email": "falsity@franklinsabers.org",
     "createdAt": "2026-11-03T14:19:13.272Z",
-    "lastLogin": "2026-11-03T14:19:13.272Z",
+    "lastLogin": "2026-12-01T17:10:10.936Z",
     "isAdmin": false,
     "isVip": false,
-    "passwordHash": "enc_sha256:acea193129571261187a5269e054809585d6ce6a84ad4e6138bff18c66715be7",
+    "passwordHash": "scrypt:fe0e1f98d975a66e483357fe3b0ec0b8:d718e3aee915f3640163afc1c2d3b70f627dd26c20efe149b393530e96bcaa513ac8eac03cded468ecc5640ba36cb6d2acd9a2bdae5251046b79ec0e06240a83",
     "loginStreak": 1,
     "lastStreakDate": "2026-11-03",
     "hasPenguinBadge": false,
@@ -3388,7 +4161,16 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ],
+    "purchasedItemIds": [
+      "store-mystery-box"
+    ]
   },
   "dully": {
     "points": 14,
@@ -3407,7 +4189,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "alexboy": {
     "points": 11,
@@ -3426,7 +4213,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "teddysweetpuffs": {
     "points": 14,
@@ -3445,7 +4235,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "samsung": {
     "points": 15,
@@ -3464,7 +4258,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "ratedrc24": {
     "points": 12,
@@ -3483,7 +4280,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "scherbertwin": {
     "points": 11,
@@ -3503,7 +4304,15 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ],
+    "purchasedItemIds": [
+      "store-mystery-box"
+    ]
   },
   "kusdhuer": {
     "points": 11,
@@ -3522,7 +4331,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "greyson19": {
     "points": 11,
@@ -3541,7 +4353,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "hhhhhhhhttttttttt": {
     "points": 11,
@@ -3560,7 +4376,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "zach124352": {
     "points": 13,
@@ -3579,7 +4399,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "yftguhiughc": {
     "points": 11,
@@ -3598,7 +4422,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "pebblees": {
     "points": 11,
@@ -3617,7 +4445,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "loe": {
     "points": 11,
@@ -3636,7 +4467,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "aaron": {
     "points": 12,
@@ -3655,7 +4490,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "dthdtyetr": {
     "points": 14,
@@ -3674,7 +4513,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "landonbob": {
     "points": 11,
@@ -3692,7 +4535,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "bob_the_banana": {
     "points": 11,
@@ -3712,7 +4559,14 @@
     "snacksInventory": {},
     "penguinHappiness": 100,
     "penguinFeedCount": 1,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ],
+    "purchasedItemIds": [
+      "store-snack-shrimp"
+    ]
   },
   "lebronglazer": {
     "points": 14,
@@ -3732,7 +4586,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "hamzatosheisty": {
     "points": 11,
@@ -3751,7 +4608,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "aaaaaaaaaaaaaa": {
     "points": 16,
@@ -3770,7 +4631,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "play_5_games",
+      "playtime_10m"
+    ]
   },
   "brewdawg1400": {
     "points": 12,
@@ -3789,7 +4656,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "keikei": {
     "points": 11,
@@ -3808,7 +4681,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "dragon_lord": {
     "points": 12,
@@ -3827,7 +4704,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "play_5_games"
+    ]
   },
   "nicholas": {
     "points": 11,
@@ -3846,7 +4728,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "tntboom": {
     "points": 12,
@@ -3865,7 +4750,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "blues15": {
     "points": 20,
@@ -3884,7 +4773,15 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "play_5_games",
+      "playtime_30m",
+      "play_15_games"
+    ]
   },
   "jaydog120912": {
     "points": 13,
@@ -3903,7 +4800,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "spidyrick1": {
     "points": 13,
@@ -3922,7 +4822,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "jax12345": {
     "points": 11,
@@ -3941,7 +4845,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "jm1234": {
     "points": 15,
@@ -3960,7 +4869,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "camfighter": {
     "points": 13,
@@ -3979,7 +4892,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "jeffery_epstein_67": {
     "points": 12,
@@ -3998,7 +4914,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "funkyehh6767": {
     "points": 11,
@@ -4016,7 +4936,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "jace123": {
     "points": 22,
@@ -4035,7 +4958,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "play_5_games"
+    ]
   },
   "dedfe": {
     "points": 11,
@@ -4054,7 +4983,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "lebronmickeymouse": {
     "points": 11,
@@ -4072,7 +5005,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "stellamaris_8193_11": {
     "points": 11,
@@ -4092,27 +5029,56 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "gamerses": {
-    "points": 12,
+    "points": 5,
     "username": "gamerses",
     "name": "ELliot",
     "email": "elliot.wellen@franklinsabers.org",
     "createdAt": "2026-11-05T11:29:21.066Z",
-    "lastLogin": "2026-11-05T11:29:21.066Z",
+    "lastLogin": "2026-12-01T20:01:49.216Z",
     "isAdmin": false,
     "isVip": false,
-    "passwordHash": "enc_sha256:89970c7e2b6aa180328e7d317329ab1a3a3c419c7e205f654ef117668865d2f2",
+    "passwordHash": "scrypt:c8cae87c5ab5cf41cb9756e56dcc5395:5ab563a655f9c018ffb38a85975e61f0ed56b66f94d4ca606b64cad8ca8960ab36fdf9916b2fe9601f122dc4c12b701f34fa9fbb476121e789eae7c012966bd2",
     "loginStreak": 1,
     "lastStreakDate": "2026-11-05",
     "hasPenguinBadge": false,
-    "mysteryGifts": [],
+    "mysteryGifts": [
+      {
+        "id": "item-scepter-7",
+        "milestone": 7,
+        "name": "Glacier Scepter",
+        "description": "A magical frozen wand carved from ancient polar ice.",
+        "icon": "🪄",
+        "category": "item",
+        "unlockedAt": "2026-12-01T00:06:45.412Z"
+      }
+    ],
     "activeProfileFrame": "ring-2 ring-cyan-400 ring-offset-2 ring-offset-slate-900 shadow-lg shadow-cyan-500/50",
     "snacksInventory": {},
     "penguinHappiness": 100,
     "penguinFeedCount": 4,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ],
+    "purchasedItemIds": [
+      "store-snack-krill",
+      "store-title-speedrunner",
+      "store-mystery-box"
+    ],
+    "unlockedTitles": [
+      "Gameland Deity 🌟",
+      "Ice Explorer Title",
+      "Speedrun Legend ⚡"
+    ]
   },
   "alrek": {
     "points": 11,
@@ -4130,7 +5096,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "kingbob23": {
     "points": 11,
@@ -4149,7 +5119,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "frank": {
     "points": 11,
@@ -4168,7 +5142,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "haimonagame": {
     "points": 11,
@@ -4187,7 +5165,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "itzr3lix": {
     "points": 12,
@@ -4207,7 +5188,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "steiner": {
     "points": 13,
@@ -4226,7 +5210,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "farhan": {
     "points": 11,
@@ -4245,7 +5233,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "aris64": {
     "points": 11,
@@ -4264,7 +5255,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "cla": {
     "points": 12,
@@ -4283,7 +5277,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "gumbum": {
     "points": 20,
@@ -4349,7 +5348,25 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "streak_3d",
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "play_5_games"
+    ],
+    "purchasedItemIds": [
+      "store-booster-lucky",
+      "store-booster-pts-2x",
+      "store-booster-panic",
+      "store-mystery-legend",
+      "store-mystery-box",
+      "store-booster-music"
+    ],
+    "unlockedTitles": [
+      "Penguin Overlord Title"
+    ]
   },
   "thatgreenguy19": {
     "points": 10,
@@ -4371,7 +5388,16 @@
     },
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "play_5_games"
+    ],
+    "purchasedItemIds": [
+      "store-snack-krill"
+    ]
   },
   "gwoehvuioherg": {
     "points": 12,
@@ -4390,7 +5416,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "max": {
     "points": 16,
@@ -4402,7 +5432,7 @@
     "isAdmin": false,
     "isVip": true,
     "vipLevel": "Gold",
-    "vipGrantedAt": "2026-11-05T18:02:08.247Z",
+    "vipGrantedAt": "2026-12-01T15:23:57.883Z",
     "passwordHash": "enc_sha256:8fa2e3762a31f0dd280a2f0da7845f812c406c991ec4224718d05b40d25b7493",
     "loginStreak": 1,
     "lastStreakDate": "2026-11-05",
@@ -4411,7 +5441,16 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "vip_unlocked",
+      "playtime_10m"
+    ],
+    "purchasedItemIds": [
+      "store-vip-gold"
+    ]
   },
   "saber": {
     "points": 11,
@@ -4430,7 +5469,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "gamehunters0": {
     "points": 11,
@@ -4449,7 +5494,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "nolan45": {
     "points": 11,
@@ -4468,7 +5518,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "gamertag": {
     "points": 11,
@@ -4487,7 +5541,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "bober": {
     "points": 11,
@@ -4506,7 +5564,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "slasvy__": {
     "points": 0,
@@ -4514,10 +5576,10 @@
     "name": "SlaSvy__",
     "email": "ndwzoo100@gmail.com",
     "createdAt": "2026-11-05T21:12:38.431Z",
-    "lastLogin": "2026-11-05T21:12:38.431Z",
+    "lastLogin": "2026-12-01T18:14:17.371Z",
     "isAdmin": false,
     "isVip": false,
-    "passwordHash": "enc_sha256:b26350dab38c3a80e9053208e25c373aa3c64b70f64ae86b76e38aeda00e53d5",
+    "passwordHash": "scrypt:ed56ce224589fdcac8fb6babc4a8a5ca:25004c7ce83ab281f4d5d818785da2ae1b43db2396eb86a83c6df2532aa19d7b947d7048410442f71403a89a452c258f3a8fd8ad5cdd8411e0664258b49d5302",
     "loginStreak": 1,
     "hasPenguinBadge": false,
     "mysteryGifts": [],
@@ -4543,7 +5605,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "kaydenissigma": {
     "points": 17,
@@ -4562,7 +5628,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "probablycannot": {
     "points": 13,
@@ -4581,7 +5653,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "larry67": {
     "points": 11,
@@ -4600,7 +5678,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "gamerboy": {
     "points": 14,
@@ -4619,7 +5701,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "kettledagoat": {
     "points": 12,
@@ -4637,7 +5725,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "omar": {
     "points": 11,
@@ -4656,7 +5748,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "tristan": {
     "points": 12,
@@ -4675,7 +5771,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "jaylathegoat22": {
     "points": 13,
@@ -4694,7 +5794,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "lukiepookie23": {
     "points": 12,
@@ -4713,7 +5818,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "slammersahib": {
     "points": 11,
@@ -4732,7 +5840,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "baseball7": {
     "points": 13,
@@ -4751,7 +5864,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "luca": {
     "points": 2,
@@ -4780,7 +5899,17 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ],
+    "purchasedItemIds": [
+      "store-mystery-mega"
+    ],
+    "unlockedTitles": [
+      "Arctic Champion Title"
+    ]
   },
   "dully8": {
     "points": 16,
@@ -4799,7 +5928,14 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m",
+      "play_5_games"
+    ]
   },
   "cyndaquilfan64": {
     "points": 6,
@@ -4828,7 +5964,17 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m",
+      "play_5_games"
+    ],
+    "purchasedItemIds": [
+      "store-mystery-mega"
+    ]
   },
   "aaryash2014": {
     "points": 26,
@@ -4847,18 +5993,24 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "johnnyboy": {
-    "points": 11,
+    "points": 12,
     "username": "johnnyboy",
     "name": "johnnyboy",
     "email": "john.caccamo@franklinsabers.org",
     "createdAt": "2026-11-06T18:49:13.514Z",
-    "lastLogin": "2026-11-06T18:49:13.514Z",
+    "lastLogin": "2026-12-01T17:14:54.566Z",
     "isAdmin": false,
     "isVip": false,
-    "passwordHash": "enc_sha256:673ea63edb69c03702f3a8a95ff337d5bf21cdcc20fe94e6332391c3a5990933",
+    "passwordHash": "scrypt:bd393d4d2363b10d28cad9f17bd1c62b:0dd8c8286d6e030e946e80e7a70afd16f0c27ed4f7d49efce63011e721e184f579842372a29658c189d642b943be61d9772ebbf5d30f2a42d526ff8284385b3c",
     "loginStreak": 1,
     "lastStreakDate": "2026-11-09",
     "hasPenguinBadge": false,
@@ -4866,7 +6018,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "eeeesock": {
     "points": 18,
@@ -4885,7 +6043,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "evangamer9000": {
     "points": 14,
@@ -4904,7 +6067,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "pream22": {
     "points": 13,
@@ -4923,7 +6090,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "noahdiazho": {
     "points": 12,
@@ -4941,7 +6111,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "test_pass_2475": {
     "points": 12,
@@ -4963,7 +6136,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "test_pass_7349": {
     "points": 14,
@@ -4985,7 +6163,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "jaxon": {
     "points": 11,
@@ -5003,7 +6187,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "test_pass_4966": {
     "points": 11,
@@ -5025,7 +6214,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "test_pass_3515": {
     "points": 11,
@@ -5047,7 +6240,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "maevez": {
     "points": 11,
@@ -5066,7 +6264,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "leo": {
     "points": 110,
@@ -5103,7 +6304,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "williamwolter": {
     "points": 12,
@@ -5122,7 +6327,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "raisin": {
     "points": 11,
@@ -5141,7 +6350,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "test_pass_7462": {
     "points": 0,
@@ -5180,7 +6392,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "stuessman": {
     "points": 13,
@@ -5199,7 +6417,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "sabers4875": {
     "points": 11,
@@ -5218,7 +6441,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "matthew": {
     "points": 12,
@@ -5236,7 +6464,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "heyyyy1232": {
     "points": 12,
@@ -5254,7 +6487,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "rayray24": {
     "points": 12,
@@ -5272,7 +6509,15 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "play_5_games",
+      "playtime_30m"
+    ],
+    "lastStreakDate": "2026-11-14"
   },
   "78_hotspur": {
     "points": 11,
@@ -5290,7 +6535,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "favorite_1",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "tubers93": {
     "points": 0,
@@ -5327,7 +6578,14 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m",
+      "play_5_games"
+    ]
   },
   "holaa": {
     "points": 13,
@@ -5347,7 +6605,14 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ],
+    "purchasedItemIds": [
+      "store-mystery-box"
+    ]
   },
   "vip_member_1777": {
     "points": 0,
@@ -5386,7 +6651,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "ljvm": {
     "points": 0,
@@ -5404,7 +6675,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "lastStreakDate": "2026-11-13",
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "laiyahscute": {
     "points": 11,
@@ -5423,7 +6700,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "lingamer90": {
     "points": 11,
@@ -5441,7 +6721,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "ronnoc": {
     "points": 12,
@@ -5460,7 +6744,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "monchi": {
     "points": 12,
@@ -5479,7 +6769,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "ohio": {
     "points": 14,
@@ -5498,7 +6794,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "jeff": {
     "points": 11,
@@ -5516,7 +6818,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "rapid": {
     "points": 15,
@@ -5535,7 +6843,14 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "play_5_games",
+      "playtime_30m"
+    ]
   },
   "h9knight1": {
     "points": 12,
@@ -5554,7 +6869,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "oogabooga": {
     "points": 11,
@@ -5573,7 +6893,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "helpmeahhh": {
     "points": 13,
@@ -5592,7 +6916,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "t1d": {
     "points": 12,
@@ -5611,7 +6940,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "bob_is_tough": {
     "points": 11,
@@ -5630,7 +6964,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "6767chezzzzzzzzzzzzzzzzzzzzzzzz": {
     "points": 11,
@@ -5649,7 +6987,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "gogo": {
     "points": 11,
@@ -5668,7 +7009,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "finny": {
     "points": 14,
@@ -5687,7 +7031,14 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "play_5_games",
+      "playtime_30m"
+    ]
   },
   "wistlingbird": {
     "points": 11,
@@ -5705,7 +7056,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "huxley": {
     "points": 11,
@@ -5723,7 +7077,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "jbappesuper": {
     "points": 19,
@@ -5742,7 +7100,14 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "play_5_games",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "isdfnsdf": {
     "points": 11,
@@ -5760,7 +7125,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "asdasd": {
     "points": 14,
@@ -5778,7 +7147,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "urmommasagirl": {
     "points": 11,
@@ -5796,7 +7170,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "jjcubanricoolkani": {
     "points": 11,
@@ -5814,7 +7193,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "milamoney": {
     "points": 11,
@@ -5833,7 +7216,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "behuasxb": {
     "points": 14,
@@ -5851,7 +7238,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "ttt2": {
     "points": 14,
@@ -5870,7 +7262,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "hii": {
     "points": 13,
@@ -5888,7 +7284,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "aaaa": {
     "points": 11,
@@ -5906,7 +7306,13 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m"
+    ]
   },
   "aasudigd": {
     "points": 0,
@@ -5942,7 +7348,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "djy": {
     "points": 17,
@@ -5961,7 +7372,15 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m",
+      "playtime_30m",
+      "play_5_games",
+      "play_15_games"
+    ]
   },
   "oli": {
     "points": 11,
@@ -5979,7 +7398,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "hendrix": {
     "points": 12,
@@ -5997,7 +7420,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "connor": {
     "points": 12,
@@ -6015,7 +7443,12 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m",
+      "playtime_10m"
+    ]
   },
   "cheese": {
     "points": 11,
@@ -6033,7 +7466,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "oliverphillips": {
     "points": 11,
@@ -6051,7 +7488,11 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "griffin": {
     "points": 12,
@@ -6069,7 +7510,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "qawsedrftgyhujk": {
     "points": 11,
@@ -6087,25 +7531,32 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
   },
   "xavier": {
-    "points": 12,
+    "points": 14,
     "username": "xavier",
     "name": "stinkeytime",
     "email": "xavier.strand@franklinsaber.org",
     "createdAt": "2026-11-13T21:10:27.388Z",
-    "lastLogin": "2026-11-13T21:10:27.388Z",
+    "lastLogin": "2026-12-01T19:32:35.782Z",
     "isAdmin": false,
     "isVip": false,
-    "passwordHash": "enc_sha256:0f051e8204684d9f15d80daf7e694aa44faade8eb49af17d79f91b63ce5d3062",
+    "passwordHash": "scrypt:dfe7043d20440051523018d990dbd489:4292eced5d54a3358cf72da05a9891e3b891e33b5dcd4f27214e0216f07af48bfbd21a2185f02a7373e13685da1e62a3b9d13d6323f2d8b17d325454576b0bba",
     "loginStreak": 1,
     "hasPenguinBadge": false,
     "mysteryGifts": [],
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "bryce19": {
     "points": 11,
@@ -6123,7 +7574,10 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
-    "isBanned": false
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game"
+    ]
   },
   "bubble_boy_2": {
     "points": 14,
@@ -6141,6 +7595,680 @@
     "snacksInventory": {},
     "penguinHappiness": 85,
     "penguinFeedCount": 0,
+    "isBanned": false,
+    "unlockedTrophyIds": [
+      "first_game",
+      "playtime_1m"
+    ]
+  },
+  "gamers": {
+    "points": 14,
+    "username": "Gamers",
+    "name": "Blah",
+    "email": "Jacks.Hamiscool.@gmail.com",
+    "passwordHash": "enc_sha256:d4cd3b9c9321bbf9ec990fefe2a9c471ce54493c9000f5d37477a30d9602365b",
+    "createdAt": "2026-11-20T20:57:02.389Z",
+    "lastLogin": "2026-11-20T20:57:02.389Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-11-29",
     "isBanned": false
+  },
+  "adam_hasan": {
+    "points": 66,
+    "username": "Adam_Hasan",
+    "name": "Adam",
+    "email": "Adam.Hasan@franklinsabers.org",
+    "passwordHash": "enc_sha256:152c13bbae4583019968dba9f376a569450eb002effaa69d1f9c4665e61333d2",
+    "createdAt": "2026-11-20T18:17:40.968Z",
+    "lastLogin": "2026-11-20T18:17:40.968Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-11-29",
+    "isBanned": false
+  },
+  "camdenj45": {
+    "points": 52,
+    "username": "camdenj45",
+    "name": "cam",
+    "email": "Camden.jensema@franklinsabers.org",
+    "passwordHash": "enc_sha256:04e43bacb65f3b7864945e586f93b1c6f4a9f9c10202f3b7125e18bcc14451e7",
+    "createdAt": "2026-11-18T14:36:26.812Z",
+    "lastLogin": "2026-11-18T14:36:26.812Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-11-30",
+    "isBanned": false
+  },
+  "holaaaa": {
+    "points": 11,
+    "username": "holaaaa",
+    "name": "laiyahiscuteee",
+    "email": "olivia.brody@franklinsabers.org",
+    "passwordHash": "enc_sha256:b589c33e2fb62aab4458e90e4f194a16f26d9ebdd09c9c4a96b76013c6e38c5e",
+    "createdAt": "2026-11-24T14:24:03.724Z",
+    "lastLogin": "2026-11-24T14:24:03.724Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-11-30",
+    "isBanned": false
+  },
+  "leo1234": {
+    "points": 19,
+    "username": "leo1234",
+    "name": "leo1234",
+    "email": "tom.hart2368@gmail.com",
+    "passwordHash": "scrypt:d28393b0b9b456406c6dad46437b8de8:c4378d7c902ccd3b27aae2fed51effb6237e31deb8f51afb318d6fad4c8c08c91b87002d48911449b516d500e707940b097eb56f95770c312f0c8a5d28f2dc5b",
+    "createdAt": "2026-11-30T16:42:33.699Z",
+    "lastLogin": "2026-11-30T16:42:33.699Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-11-30",
+    "hasPenguinBadge": false,
+    "mysteryGifts": [],
+    "isBanned": false
+  },
+  "hehe": {
+    "points": 12,
+    "username": "HEHE",
+    "name": "HE",
+    "email": "Evan.hoffman@franklinsabers.org",
+    "passwordHash": "enc_sha256:c6b9876e7725bd0a2fd2e26da24959440a0fce58bd8759544ee515082273c2da",
+    "createdAt": "2026-11-23T14:01:35.688Z",
+    "lastLogin": "2026-11-23T14:01:35.688Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-11-30",
+    "isBanned": false
+  },
+  "n_8": {
+    "points": 11,
+    "username": "N_8",
+    "name": "naten",
+    "email": "nathan.hoffman@franklinsabers.org",
+    "passwordHash": "scrypt:0d72cb9265c3e01dcf1812adb1ad5dc1:9da7189d686b7e9009f4b6a9cf640e23e9d5865ed44b96184d6959fd01c36dc4bbfaa83bc314f822c610bb53d6061669fc6760d1033f95e0cb73bef38ff28d6a",
+    "createdAt": "2026-11-30T22:08:03.172Z",
+    "lastLogin": "2026-11-30T22:08:03.172Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-11-30",
+    "hasPenguinBadge": false,
+    "mysteryGifts": [],
+    "isBanned": false
+  },
+  "aj372ej": {
+    "points": 20,
+    "username": "aj372ej",
+    "name": "Alex42894",
+    "email": "levi.aleksandrowicz@franklinsabers.org",
+    "passwordHash": "enc_sha256:8a88ef6ab0bf5c4b2b987394acd474d72128c1f24db2e701195a0706ae749102",
+    "createdAt": "2026-11-24T16:39:13.061Z",
+    "lastLogin": "2026-11-24T16:39:13.061Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-11-30",
+    "isBanned": false
+  },
+  "maceyt": {
+    "points": 29,
+    "username": "Maceyt",
+    "name": "Macey",
+    "email": "macey.thill@franklinsabers.org",
+    "passwordHash": "enc_sha256:e7d240b8fa139246b0c3c497747a4e394c7a97c34a506fa7f100cea6a01136b6",
+    "createdAt": "2026-11-19T21:05:01.026Z",
+    "lastLogin": "2026-11-19T21:05:01.026Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-11-30",
+    "isBanned": false
+  },
+  "basketballguy": {
+    "points": 28,
+    "username": "basketballguy",
+    "name": "basketballguy",
+    "email": "antonis.tsotras@franklinsabers.org",
+    "passwordHash": "enc_sha256:3b5751f30864e3ee6b8c36b88c9197622f3ff68ec297a2da89008adc9792c781",
+    "createdAt": "2026-11-11T19:40:02.177Z",
+    "lastLogin": "2026-11-11T19:40:02.177Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "twixhamster": {
+    "points": 21,
+    "username": "TwixHamster",
+    "name": "TwixHamster",
+    "email": "arthur.denhoed@franklinsabers.org",
+    "passwordHash": "enc_sha256:3eea98b9b6fcbf7e543acf82005ede1cf67a876851ddee3b0744f395092eb52b",
+    "createdAt": "2026-11-20T23:39:48.855Z",
+    "lastLogin": "2026-11-20T23:39:48.855Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "ratt": {
+    "points": 16,
+    "username": "ratt",
+    "name": "ratt",
+    "email": "abc@abc.org",
+    "passwordHash": "enc_sha256:ee4bf5c4204630e252aab404e95de502a57ac9b34bb56aa9732228deff2608b3",
+    "createdAt": "2026-11-24T16:49:56.673Z",
+    "lastLogin": "2026-11-24T16:49:56.673Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "adgjoh": {
+    "points": 16,
+    "username": "adgjoh",
+    "name": "aksh",
+    "email": "Aksh.khuttan@franklinsabers.org",
+    "passwordHash": "enc_sha256:2f288b92b2f7b872debaeb2e6b59d36509ae04adcc22f30e0b40c3ec69d555f4",
+    "createdAt": "2026-11-20T19:23:52.646Z",
+    "lastLogin": "2026-11-20T19:23:52.646Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "fih": {
+    "points": 12,
+    "username": "fih",
+    "name": "Lamine",
+    "email": "Colton.stong@icloud.com",
+    "passwordHash": "enc_sha256:56023429cf11a51f139aa5e7828eb3d68a9f412843bc4c2e18a77f8a6e3c61b3",
+    "createdAt": "2026-11-23T17:51:56.230Z",
+    "lastLogin": "2026-11-23T17:51:56.230Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "bdynamite828": {
+    "points": 11,
+    "username": "BDynamite828",
+    "name": "levi",
+    "email": "levielsen4@gmail.com",
+    "passwordHash": "enc_sha256:76c59636c206692ca959219a2cb8b52aeef7250c3f20443301bc56030113c40c",
+    "createdAt": "2026-11-20T17:35:04.097Z",
+    "lastLogin": "2026-11-20T17:35:04.097Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "nolon": {
+    "points": 22,
+    "username": "nolon",
+    "name": "nolon",
+    "email": "nolan.xiong@franklinsabers.org",
+    "passwordHash": "enc_sha256:56fe4e96ee877b98c5e544895db37359f8cd3b0682c127b104fed514e8051109",
+    "createdAt": "2026-11-16T19:15:25.276Z",
+    "lastLogin": "2026-11-16T19:15:25.276Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "mamoo": {
+    "points": 13,
+    "username": "mamoo",
+    "name": "Matt",
+    "email": "matthew.lindsay@franklinsabers.org",
+    "passwordHash": "enc_sha256:478d0bfff7a97fd2faafc910c5055df568359dabbe7ab514a09c65c351d64527",
+    "createdAt": "2026-11-24T20:42:46.419Z",
+    "lastLogin": "2026-11-24T20:42:46.419Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "roman": {
+    "points": 12,
+    "username": "roman",
+    "name": "romanthegoat",
+    "email": "roman@gmail.com",
+    "passwordHash": "enc_sha256:e7d240b8fa139246b0c3c497747a4e394c7a97c34a506fa7f100cea6a01136b6",
+    "createdAt": "2026-11-16T14:07:19.741Z",
+    "lastLogin": "2026-11-16T14:07:19.741Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "cowlover": {
+    "points": 11,
+    "username": "COWLOVER",
+    "name": "Ava",
+    "email": "ava.cerasoli@fraklinsabers.org",
+    "createdAt": "2026-11-14T03:48:20.497Z",
+    "lastLogin": "2026-11-14T03:48:20.497Z",
+    "unlockedTrophyIds": [
+      "first_game"
+    ],
+    "isBanned": false,
+    "isAdmin": false
+  },
+  "mmememmmeme": {
+    "points": 10,
+    "username": "mmememmmeme",
+    "name": "the man",
+    "email": "myles.bartos@franklinsabers.org",
+    "passwordHash": "scrypt:f30dfe9e7cd2ec64db6d0d9c25e7c9b9:8e9da3fc15eedd7669a9078dff3522892645f2ac00a53aab37920d50c7837cb5fc13cbc6fc2fa029e81e08a233d0becd264a234910f1547165c6373b63d73946",
+    "createdAt": "2026-12-01T15:24:15.864Z",
+    "lastLogin": "2026-12-01T15:33:23.682Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "hasPenguinBadge": false,
+    "mysteryGifts": [],
+    "isBanned": false
+  },
+  "beatblazer1": {
+    "points": 12,
+    "username": "Beatblazer1",
+    "name": "Beatblazer1",
+    "email": "Andyrgaming2014@gmail.com",
+    "passwordHash": "enc_sha256:82e06804d3285e6ac6b09775561319415f8b36355626b317942b6af82f11d9ea",
+    "createdAt": "2026-11-20T18:24:13.384Z",
+    "lastLogin": "2026-11-20T18:24:13.384Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "leeudagoat": {
+    "points": 33,
+    "username": "leeudagoat",
+    "name": "gfgdyvrvdrtd",
+    "email": "leevi.birr@franklinsabers.org",
+    "passwordHash": "enc_sha256:bbe4b04730ecbe0d30ff52f50570c7c91c2b4e00e2f97ef494b457ff216e78f6",
+    "createdAt": "2026-11-20T16:36:42.716Z",
+    "lastLogin": "2026-11-20T16:36:42.716Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "optank2016": {
+    "points": 18,
+    "username": "OPTANK2016",
+    "name": "Max",
+    "email": "maxwell.tyrcha@franklinsabers.org",
+    "passwordHash": "enc_sha256:b901cef07a80c0f7a2da0af2dff123ee0f9d22ecc490c23fabe10200b811ec77",
+    "createdAt": "2026-11-23T21:47:52.009Z",
+    "lastLogin": "2026-11-23T21:47:52.009Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "lebron": {
+    "points": 29,
+    "username": "lebron",
+    "name": "lebron",
+    "email": "christopher.li@gmail.com",
+    "passwordHash": "enc_sha256:fb50ebcf9e9e56ddc81131564d0c37984d3f0ec31f32c021d6e56aaaed84e849",
+    "createdAt": "2026-11-19T16:57:11.198Z",
+    "lastLogin": "2026-11-19T16:57:11.198Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "knull": {
+    "points": 18,
+    "username": "knull",
+    "name": "knull",
+    "email": "Brayden.dilauro@franklinsabers.org",
+    "passwordHash": "enc_sha256:b589c33e2fb62aab4458e90e4f194a16f26d9ebdd09c9c4a96b76013c6e38c5e",
+    "createdAt": "2026-11-20T16:47:43.203Z",
+    "lastLogin": "2026-11-20T16:47:43.203Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "logobozo": {
+    "points": 15,
+    "username": "logobozo",
+    "name": "logobozo",
+    "email": "Logan.lybek@franklinsabers.org",
+    "passwordHash": "enc_sha256:f0779c29d8749feb86996e2feb1dcf0c7a5d0ac96109eb43d82b3bf9972dabd2",
+    "createdAt": "2026-11-20T16:37:16.787Z",
+    "lastLogin": "2026-11-20T16:37:16.787Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "leo8coolkid": {
+    "points": 26,
+    "username": "leo8coolkid",
+    "name": "leo8coolkid",
+    "email": "Leo.patzer@Sabers.org",
+    "passwordHash": "enc_sha256:a9e219ed50ef38029c5a9cce29daa2f37c5b4a2d52b82a73e22f169d2708efb5",
+    "createdAt": "2026-11-18T16:51:17.470Z",
+    "lastLogin": "2026-11-18T16:51:17.470Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "thegoat": {
+    "points": 37,
+    "username": "thegoat",
+    "name": "thegoat",
+    "email": "henry.konicek@gmail.com",
+    "passwordHash": "enc_sha256:838a5ad57c3911311e7cbff93d0b45733097f1ac922b48691e8722bc90d7f0c7",
+    "createdAt": "2026-11-18T01:44:53.129Z",
+    "lastLogin": "2026-11-18T01:44:53.129Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "brady36137": {
+    "points": 11,
+    "username": "brady36137",
+    "name": "brady",
+    "email": "brady.rudelich@franklinsabers.org",
+    "passwordHash": "scrypt:a3dd413af2e7aba109d8f649cb876e07:acd354e9ab72d26c5d5fd6fc785adbedb505c6e7cef3683105b74cc8efb071177d4fd790fffc8ce36277929a4ab0db28f827069a3bb2e0666313d5c4ebcf2e65",
+    "createdAt": "2026-12-01T17:03:54.408Z",
+    "lastLogin": "2026-12-01T17:03:54.408Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "hasPenguinBadge": false,
+    "mysteryGifts": [],
+    "isBanned": false
+  },
+  "abc123": {
+    "points": 22,
+    "username": "abc123",
+    "name": "cheess",
+    "email": "lucas.rios@franklinsabers.org",
+    "passwordHash": "enc_sha256:d8b8b37f5d87cfb70503956ad3b324142e760b9d9a08f75c965bdee6c31e3a84",
+    "createdAt": "2026-11-20T17:03:27.431Z",
+    "lastLogin": "2026-11-20T17:03:27.431Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "tungtugntugnntggrnl": {
+    "points": 18,
+    "username": "tungtugntugnntggrnl",
+    "name": "TUNG TUNG tung sahbit",
+    "email": "Logan.raupp@franklinsabers.org",
+    "passwordHash": "enc_sha256:b0e216df31ea8fa11b2677cd475382c50bef87a0eb307b714cc1b7cecabb8095",
+    "createdAt": "2026-11-17T19:46:05.192Z",
+    "lastLogin": "2026-11-17T19:46:05.192Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "lepauljames": {
+    "points": 11,
+    "username": "LePaulJames",
+    "name": "Paul Lanzdorf",
+    "email": "Paul.lanzdorf@franklinsabers.org",
+    "passwordHash": "enc_sha256:0f1946f336810ac315ffe3f287e3dd950d4a1ab7fa36be5b184e221151555a36",
+    "createdAt": "2026-11-23T20:05:25.677Z",
+    "lastLogin": "2026-11-23T20:05:25.677Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "gdragonloveer": {
+    "points": 10,
+    "username": "GdragonLoveer",
+    "name": "Saphiiiiireeeee",
+    "email": "saphira.edgerton@franklinsabers.org",
+    "passwordHash": "enc_sha256:ebbfa32db351cde6524f480a6b1491e99d8af3b1544c90525681e5efe6b51ff4",
+    "createdAt": "2026-11-25T02:03:47.211Z",
+    "lastLogin": "2026-11-25T02:03:47.211Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "zaidkhan": {
+    "points": 42,
+    "username": "ZaidKhan",
+    "name": "ZaidK",
+    "email": "zaid.khan@franklinsabers.org",
+    "passwordHash": "enc_sha256:1983345878b7342b21f7bb41950c7c2520d6430f604fc48a14f6bcda8eedcb28",
+    "createdAt": "2026-11-18T19:49:07.179Z",
+    "lastLogin": "2026-11-18T19:49:07.179Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "awix_the_great": {
+    "points": 11,
+    "username": "Awix_the_great",
+    "name": "Awix",
+    "email": "Alexander.harwig@franklinsabers.org",
+    "passwordHash": "scrypt:b4660bd79c14e255d9045dc358bd75a4:dd497f9e7208f5f16f610f54c3217b2673ecb3a3c08e1cad1f97a7ade778104f6d2e2172dd412b42114c0fe8bb1beb404be290ee2d13bed535cdcf132110f39f",
+    "createdAt": "2026-12-01T17:44:32.622Z",
+    "lastLogin": "2026-12-01T17:44:32.622Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "hasPenguinBadge": false,
+    "mysteryGifts": [],
+    "isBanned": false
+  },
+  "dan15": {
+    "points": 16,
+    "username": "Dan15",
+    "name": "Dan15",
+    "email": "daniel.pikelja@franklinsabers.org",
+    "passwordHash": "enc_sha256:f23bbe6b29f3546ab83b4e52be3a0092f0024315378ee533682889915cbe4a86",
+    "createdAt": "2026-11-17T18:23:00.901Z",
+    "lastLogin": "2026-11-17T18:23:00.901Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "isBanned": false
+  },
+  "gaemr823942893": {
+    "points": 24,
+    "username": "gaemr823942893",
+    "name": "GAMER67",
+    "email": "Samuel.Hansen@franklinsabers.org",
+    "passwordHash": "enc_sha256:0febe1dfac3381c6e8d612839eb42845a53e1eb720b1d879e099f9d2a0388cf0",
+    "createdAt": "2026-11-19T18:25:59.993Z",
+    "lastLogin": "2026-11-19T18:25:59.993Z",
+    "isAdmin": false,
+    "isVip": false,
+    "avatar": "classic",
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "purchasedItemIds": [
+      "store-mystery-box"
+    ],
+    "isBanned": false
+  },
+  "jjjhuuuuuuu": {
+    "points": 111,
+    "username": "jjjhuuuuuuu",
+    "name": "higr",
+    "email": "jackson.mauga@franklinsabers.org",
+    "passwordHash": "scrypt:68d111ed6e940f1199a036407340c066:33e32dd6941474e32b3c1323446ee0c3279a37c8f051625dbb21f7de1c3080513043618d2dc81501b21f453d3ac8acf667ed2fd8b43895a5964f8a9ac791a42e",
+    "createdAt": "2026-12-01T18:04:47.787Z",
+    "lastLogin": "2026-12-01T18:05:34.490Z",
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "hasPenguinBadge": false,
+    "mysteryGifts": [],
+    "isBanned": false,
+    "purchasedItemIds": []
+  },
+  "nolanday": {
+    "username": "nolanday",
+    "name": "nolanday",
+    "email": "nolan.day@franklinsabers.org",
+    "passwordHash": "scrypt:ae60d974789b8420837bb0345c504843:6c66e568f3bf5a8436ba706073e82b9773467c6d794775c815a551b32de73ab65744566f49c7b9d0c4d60d90413384de660c7de44c11f473ece374bcee2972af",
+    "createdAt": "2026-12-01T18:11:11.050Z",
+    "lastLogin": "2026-12-01T18:11:11.050Z",
+    "points": 11,
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "hasPenguinBadge": false,
+    "mysteryGifts": []
+  },
+  "jasper": {
+    "username": "Jasper",
+    "name": "Jasper",
+    "email": "jasper.lee@franklinsabers.org",
+    "passwordHash": "enc_sha256:6b0180bdee8d1670de75afea0ff9969226ee70324ee2e1f7dd18a6b4ec64d107",
+    "createdAt": "2026-11-17T18:22:24.094Z",
+    "lastLogin": "2026-11-17T18:22:24.094Z",
+    "points": 18,
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01"
+  },
+  "pibble": {
+    "username": "Pibble",
+    "name": "pibble",
+    "email": "masonrewolinski@franklinsabers.org",
+    "passwordHash": "enc_sha256:d2292186b90745cf8a79b0c2e29395314fcf76686104586527b58058f0e726cf",
+    "createdAt": "2026-11-19T18:40:03.830Z",
+    "lastLogin": "2026-11-19T18:40:03.830Z",
+    "points": 14,
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01"
+  },
+  "slappy": {
+    "username": "slappy",
+    "name": "poop",
+    "email": "rhg8rgrgrgirigu@bbc.org",
+    "passwordHash": "enc_sha256:3841796b5820055fb655419afdc7500c51b8d4052532655d9f06a7e3be8f4a24",
+    "createdAt": "2026-11-24T20:35:57.611Z",
+    "lastLogin": "2026-11-24T20:35:57.611Z",
+    "points": 10,
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01"
+  },
+  "ryhard": {
+    "username": "ryhard",
+    "name": "wayylon",
+    "email": "ryhard@ryhard.org",
+    "passwordHash": "enc_sha256:2b71aae28604588148e1f9a413d5fc3ec9fd43dffd8d5e29a34ccbee69454787",
+    "createdAt": "2026-11-23T16:29:47.265Z",
+    "lastLogin": "2026-11-23T16:29:47.265Z",
+    "points": 30,
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01"
+  },
+  "sebistuff67": {
+    "username": "Sebistuff67",
+    "name": "Sebaddie",
+    "email": "Sebastian.Rebollar@franklinsabers.org",
+    "passwordHash": "enc_sha256:ba14e61a46200e386b8d7f7ad06825958784e25c699daf87b0b9e8474380d7d0",
+    "createdAt": "2026-11-20T19:19:48.333Z",
+    "lastLogin": "2026-11-20T19:19:48.333Z",
+    "points": 15,
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01",
+    "purchasedItemIds": [
+      "store-mystery-mega"
+    ]
+  },
+  "glass": {
+    "username": "glass",
+    "name": "Blake",
+    "email": "blake.piwowarczyk@franklinsabers.org",
+    "passwordHash": "enc_sha256:abe18ef29a95dd9ea7d8a3fca2e42c31777c719e3a28fbe62c9654c60e0f1359",
+    "createdAt": "2026-11-20T19:20:01.524Z",
+    "lastLogin": "2026-11-20T19:20:01.524Z",
+    "points": 13,
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01"
+  },
+  "coleplays": {
+    "username": "ColePlays",
+    "name": "ColePlays",
+    "email": "fuzzypinkjules121@gmail.com",
+    "passwordHash": "enc_sha256:40d05ec2447e94fa695fe3466da022afb53f5a3791c90f58c186b1d1f438e088",
+    "createdAt": "2026-11-20T19:32:00.423Z",
+    "lastLogin": "2026-11-20T19:32:00.423Z",
+    "points": 32,
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01"
+  },
+  "trickster8719": {
+    "username": "Trickster8719",
+    "name": "Trickster8719",
+    "email": "Neal.Engel@franklinsabers.org",
+    "passwordHash": "enc_sha256:b0394fc45365e68a7b6bf0048f32649145c804eb4d93c7340a64fc334920620a",
+    "createdAt": "2026-11-24T19:36:48.445Z",
+    "lastLogin": "2026-11-24T19:36:48.445Z",
+    "points": 11,
+    "isAdmin": false,
+    "isVip": false,
+    "loginStreak": 1,
+    "lastStreakDate": "2026-12-01"
   }
 }

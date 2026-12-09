@@ -25,6 +25,8 @@ const SESSION_SECRET =
 const DEFAULT_ALLOWED_ORIGINS = [
   'https://ishaany83-arch.github.io',
   'https://penguin-tech2.github.io',
+  'https://penguin-tech5.github.io',
+  'https://mathhelpercoder.github.io',
   'https://ais-dev-3rkm6fobgoyytw6ll5xdqk-409276822889.us-east5.run.app',
   'https://ais-pre-3rkm6fobgoyytw6ll5xdqk-409276822889.us-east5.run.app',
 ];
@@ -358,8 +360,13 @@ function normalizeAndSerializeUsersStore(): string {
 }
 
 // Persistence functions
+let lastKnownPrimaryFileMtimeMs = 0;
+
 function loadPersistedUsers() {
   const primaryLoaded = readValidUsersJsonFile(USERS_FILE_PATH);
+  if (primaryLoaded) {
+    lastKnownPrimaryFileMtimeMs = primaryLoaded.mtimeMs;
+  }
   const mirrorSources = [PERMANENT_ARCHIVE_PATH, USERS_BACKUP_PATH]
     .map((p) => readValidUsersJsonFile(p))
     .filter((item): item is NonNullable<typeof item> => Boolean(item));
@@ -382,16 +389,22 @@ function loadPersistedUsers() {
   }
 
   // Never allow the old hardcoded default password hash on the primary admin account unless claimed explicitly
+  let startupModifiedStore = !primaryLoaded || primaryLoaded.mtimeMs < maxMirrorMtime - 2000 || mirrorSources.length < 2;
   const adminRec = serverUsersStore[PRIMARY_ADMIN_USERNAME];
   if (adminRec) {
+    if (!adminRec.isAdmin || !adminRec.isVip || !adminRec.vipLevel) {
+      startupModifiedStore = true;
+    }
     adminRec.isAdmin = true;
     adminRec.isVip = true;
     adminRec.vipLevel = adminRec.vipLevel || 'Diamond';
     if (!adminRec.adminClaimed && adminRec.passwordHash === LEGACY_UNCLAIMED_ADMIN_HASH) {
       adminRec.passwordHash = '';
       adminRec.adminClaimed = false;
-    } else if (adminRec.passwordHash && isScryptHash(adminRec.passwordHash)) {
+      startupModifiedStore = true;
+    } else if (adminRec.passwordHash && isScryptHash(adminRec.passwordHash) && !adminRec.adminClaimed) {
       adminRec.adminClaimed = true;
+      startupModifiedStore = true;
     }
   }
 
@@ -405,15 +418,19 @@ function loadPersistedUsers() {
     }
     if (rec && 'password' in rec) {
       delete rec.password;
+      upgradedCount++;
     }
   });
 
   console.log(`✅ Loaded & unified ${Object.keys(serverUsersStore).length} accounts from disk storage.`);
   if (upgradedCount > 0) {
     console.log(`🔒 Upgraded ${upgradedCount} password records to scrypt.`);
+    startupModifiedStore = true;
   }
 
-  savePersistedUsers(false);
+  if (startupModifiedStore) {
+    savePersistedUsers(false);
+  }
 }
 
 function writeAtomicFileSync(targetPath: string, content: string) {
@@ -456,6 +473,11 @@ function savePersistedUsers(appendLedger: boolean = true) {
     writeAtomicFileSync(USERS_FILE_PATH, serialized);
     writeAtomicFileSync(PERMANENT_ARCHIVE_PATH, serialized);
     writeAtomicFileSync(USERS_BACKUP_PATH, serialized);
+    try {
+      lastKnownPrimaryFileMtimeMs = fs.statSync(USERS_FILE_PATH).mtimeMs;
+    } catch {
+      // Ignore stat failures after write
+    }
 
     if (appendLedger) {
       try {
@@ -481,7 +503,9 @@ interface DiskBackupSnapshotInfo {
   accountCount: number;
 }
 
-function listDiskBackupSnapshots(): DiskBackupSnapshotInfo[] {
+const snapshotCountCache = new Map<string, { mtimeMs: number; size: number; accountCount: number }>();
+
+function listDiskBackupSnapshots(includeCounts: boolean = true): DiskBackupSnapshotInfo[] {
   try {
     ensureBackupsDir();
     const files = fs.readdirSync(BACKUPS_DIR).filter((name) => SNAPSHOT_FILENAME_REGEX.test(name));
@@ -494,13 +518,25 @@ function listDiskBackupSnapshots(): DiskBackupSnapshotInfo[] {
         const stats = fs.statSync(safePath);
         if (!stats.isFile()) continue;
         let accountCount = 0;
-        try {
-          const parsed = JSON.parse(fs.readFileSync(safePath, 'utf-8'));
-          if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
-            accountCount = Object.keys(parsed).length;
+        if (includeCounts) {
+          const cached = snapshotCountCache.get(filename);
+          if (cached && cached.mtimeMs === stats.mtimeMs && cached.size === stats.size) {
+            accountCount = cached.accountCount;
+          } else {
+            try {
+              const parsed = JSON.parse(fs.readFileSync(safePath, 'utf-8'));
+              if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+                accountCount = Object.keys(parsed).length;
+              }
+            } catch {
+              accountCount = 0;
+            }
+            snapshotCountCache.set(filename, {
+              mtimeMs: stats.mtimeMs,
+              size: stats.size,
+              accountCount,
+            });
           }
-        } catch {
-          accountCount = 0;
         }
         entries.push({
           filename,
@@ -524,13 +560,14 @@ function listDiskBackupSnapshots(): DiskBackupSnapshotInfo[] {
 
 function pruneOldDiskBackups() {
   try {
-    const snapshots = listDiskBackupSnapshots();
+    const snapshots = listDiskBackupSnapshots(false);
     if (snapshots.length <= MAX_DISK_BACKUP_SNAPSHOTS) return;
     const toDelete = snapshots.slice(MAX_DISK_BACKUP_SNAPSHOTS);
     for (const item of toDelete) {
       const safePath = resolveSnapshotPathSafe(item.filename);
       if (safePath && fs.existsSync(safePath)) {
         fs.unlinkSync(safePath);
+        snapshotCountCache.delete(item.filename);
       }
     }
   } catch (err) {
@@ -547,13 +584,16 @@ function createDiskBackupSnapshot(
     const serialized = normalizeAndSerializeUsersStore();
 
     if (skipIfUnchanged) {
-      const existing = listDiskBackupSnapshots();
+      const existing = listDiskBackupSnapshots(false);
       if (existing.length > 0) {
         const latestPath = resolveSnapshotPathSafe(existing[0].filename);
         if (latestPath && fs.existsSync(latestPath)) {
           const latestRaw = fs.readFileSync(latestPath, 'utf-8');
           if (latestRaw === serialized) {
-            return existing[0];
+            return {
+              ...existing[0],
+              accountCount: Object.keys(serverUsersStore).length,
+            };
           }
         }
       }
@@ -581,6 +621,11 @@ function createDiskBackupSnapshot(
       sizeBytes: stats.size,
       accountCount: Object.keys(serverUsersStore).length,
     };
+    snapshotCountCache.set(filename, {
+      mtimeMs: stats.mtimeMs,
+      size: stats.size,
+      accountCount: info.accountCount,
+    });
     console.log(`💾 Created ${reason} backup snapshot: backups/${filename} (${info.accountCount} accounts)`);
     return info;
   } catch (err) {
@@ -590,7 +635,10 @@ function createDiskBackupSnapshot(
 }
 
 loadPersistedUsers();
-createDiskBackupSnapshot('startup', true);
+const startupBackupTimer = setTimeout(() => {
+  createDiskBackupSnapshot('startup', true);
+}, 250);
+startupBackupTimer.unref?.();
 
 const backupScheduleTimer = setInterval(() => {
   createDiskBackupSnapshot('scheduled', false);
@@ -1920,45 +1968,65 @@ app.post('/api/users/recover-local', (req, res) => {
 });
 
 // --- Frontend Dev / Static Serving ---
+let activeViteServer: { close?: () => Promise<void> } | null = null;
+
 async function startServer() {
   const entryScript = (process.argv[1] || '').toLowerCase();
   const isBundledServer = entryScript.endsWith('.cjs') || entryScript.endsWith('.js');
   const isProduction = process.env.NODE_ENV === 'production' || isBundledServer;
 
   if (!isProduction) {
-    try {
-      const { createServer: createViteServer } = await import('vite');
-      const vite = await createViteServer({
-        server: {
-          middlewareMode: true,
-          hmr: { server: httpServer },
-        },
-        appType: 'spa',
+    // Initialize Vite asynchronously so httpServer binds PORT immediately on startup.
+    const viteReady = import('vite')
+      .then(({ createServer: createViteServer }) =>
+        createViteServer({
+          server: {
+            middlewareMode: true,
+            hmr: process.env.DISABLE_HMR === 'true' ? false : { server: httpServer },
+          },
+          appType: 'spa',
+        })
+      )
+      .then((vite) => {
+        activeViteServer = vite;
+        return vite;
+      })
+      .catch((e) => {
+        console.warn('Vite dev server middleware not loaded:', e);
+        return null;
       });
-      app.use(vite.middlewares);
 
-      app.use('*', async (req, res, next) => {
-        const url = req.originalUrl;
-        if (url.startsWith('/api') || url.startsWith('/socket.io')) {
-          return next();
+    app.use(async (req, res, next) => {
+      const url = req.originalUrl;
+      if (url.startsWith('/api') || url.startsWith('/socket.io')) {
+        return next();
+      }
+      const vite = activeViteServer ?? (await viteReady);
+      if (!vite) return next();
+      return (vite as any).middlewares(req, res, next);
+    });
+
+    app.use('*', async (req, res, next) => {
+      const url = req.originalUrl;
+      if (url.startsWith('/api') || url.startsWith('/socket.io')) {
+        return next();
+      }
+      const vite = activeViteServer ?? (await viteReady);
+      if (!vite) return next();
+      try {
+        const indexPath = path.join(process.cwd(), 'index.html');
+        if (fs.existsSync(indexPath)) {
+          let template = fs.readFileSync(indexPath, 'utf-8');
+          template = await (vite as any).transformIndexHtml(url, template);
+          res.status(200).set({ 'Content-Type': 'text/html' }).end(template);
+        } else {
+          next();
         }
-        try {
-          const indexPath = path.join(process.cwd(), 'index.html');
-          if (fs.existsSync(indexPath)) {
-            let template = fs.readFileSync(indexPath, 'utf-8');
-            template = await vite.transformIndexHtml(url, template);
-            res.status(200).set({ 'Content-Type': 'text/html' }).end(template);
-          } else {
-            next();
-          }
-        } catch (e: any) {
-          vite.ssrFixStacktrace?.(e);
-          next(e);
-        }
-      });
-    } catch (e) {
-      console.warn('Vite dev server middleware not loaded:', e);
-    }
+      } catch (e: any) {
+        (vite as any).ssrFixStacktrace?.(e);
+        next(e);
+      }
+    });
   } else {
     const cwdDist = path.join(process.cwd(), 'dist');
     const scriptDir = process.argv[1] ? path.dirname(path.resolve(process.argv[1])) : cwdDist;
@@ -2005,8 +2073,29 @@ function gracefulShutdown(signal: string) {
   if (isShuttingDown) return;
   isShuttingDown = true;
   console.log(`🛑 Received ${signal}, shutting down cleanly...`);
+  clearTimeout(startupBackupTimer);
   clearInterval(backupScheduleTimer);
-  savePersistedUsers(false);
+  let primaryExternallyUpdated = false;
+  try {
+    if (fs.existsSync(USERS_FILE_PATH)) {
+      const currentMtime = fs.statSync(USERS_FILE_PATH).mtimeMs;
+      if (lastKnownPrimaryFileMtimeMs > 0 && currentMtime > lastKnownPrimaryFileMtimeMs + 500) {
+        primaryExternallyUpdated = true;
+      }
+    }
+  } catch {
+    // Proceed with normal save
+  }
+  if (!primaryExternallyUpdated) {
+    savePersistedUsers(false);
+  } else {
+    console.log('ℹ️ Detected newer external users_registry_data.json on disk; skipping shutdown overwrite.');
+  }
+  try {
+    activeViteServer?.close?.().catch(() => {});
+  } catch {
+    // Ignore Vite close errors
+  }
   try {
     io.close();
   } catch {
@@ -2015,6 +2104,7 @@ function gracefulShutdown(signal: string) {
   httpServer.close(() => {
     process.exit(0);
   });
+  httpServer.closeAllConnections?.();
   setTimeout(() => process.exit(0), 2500).unref?.();
 }
 
