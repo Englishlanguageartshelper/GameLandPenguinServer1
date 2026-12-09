@@ -12,7 +12,7 @@
     "rating": 5.0,
     "playCount": 14200,
     "controls": [
-      { "key": "Arrow Keys", "action": "Steer your block or character up, down, left, and right." },
+      { "key": "Arrow Keys", : "Steer your block or character up, down, left, and right." },
     ],
     "author": "Voodoo",
     "isFeatured": true,
