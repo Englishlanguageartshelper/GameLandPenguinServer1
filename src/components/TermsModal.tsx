@@ -463,7 +463,7 @@ export const TermsModal: React.FC<TermsModalProps> = ({
                     <span>1. Minimalist Data Collection Principle</span>
                   </h4>
                   <p className="text-slate-300 pl-5 leading-relaxed">
-                    GameLand collects only the minimum information required to run your profile on our migrated backend server: your chosen alphanumeric username, optional display name or email address (if voluntarily provided), a salted/encrypted password hash (automatically upgraded to server-side scrypt hashing on login), Fish Coins balance, avatar cosmetics, VIP tier/order status, and moderation records. We do not require, request, or store telephone numbers, physical addresses, payment credentials, biometric data, or precise location data.
+                    GameLand collects only the minimum information required to run your profile: your chosen alphanumeric username, optional display name or email address (if voluntarily provided), a salted/encrypted password hash, Fish Coins balance, avatar cosmetics, VIP tier/order status, and moderation records. We do not require, request, or store telephone numbers, physical addresses, payment credentials, biometric data, or precise location data.
                   </p>
                 </div>
 
@@ -473,7 +473,7 @@ export const TermsModal: React.FC<TermsModalProps> = ({
                     <span>2. In-Memory Session Security &amp; Local Browser Storage</span>
                   </h4>
                   <p className="text-slate-300 pl-5 leading-relaxed">
-                    Live authentication tokens are kept strictly in temporary JavaScript runtime memory and are automatically cleared whenever you refresh or close your browser tab (prompting an inline password Reconnect to restore live sync). Local browser storage (<code>localStorage</code>) is used for client preferences such as favorites, volume settings, cached profile view state, and one-time recovery of legacy offline accounts onto the dedicated server—never for cross-site advertising tracking.
+                    Optional live sync tokens are kept strictly in temporary JavaScript runtime memory and are cleared whenever you refresh or close your browser tab. Local browser storage (<code>localStorage</code>) securely stores your profile state, encrypted password hash, favorites, and settings directly on your device so GameLand works without requiring a backend connection—never for cross-site advertising tracking.
                   </p>
                 </div>
 

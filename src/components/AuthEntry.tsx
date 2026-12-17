@@ -132,7 +132,7 @@ export const AuthEntry: React.FC<AuthEntryProps> = ({ onLoginSuccess, initialErr
       const result = await registerAccountAsync(username, password, fullName, email);
       if (result.success && result.user) {
         const welcomeName = result.user.name || result.user.username;
-        setSuccessMessage(`Account created successfully! Saved permanently in backend database, welcome ${welcomeName}.`);
+        setSuccessMessage(`Account created successfully! Welcome to GameLand, ${welcomeName}.`);
         refreshAccountsList();
         setTimeout(() => {
           onLoginSuccess(result.user!);
